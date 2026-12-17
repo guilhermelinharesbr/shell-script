@@ -13,7 +13,7 @@
 
 Em shell script, **argumentos** (ou **parâmetros posicionais**) são os valores passados para o script na linha de comando no momento em que ele é executado, permitindo alterar o comportamento dele sem precisar editar o código.
 
-Eles são acessados por posição usando variáveis especiais: $1 é o primeiro argumento, $2 o segundo, e assim por diante, enquanto $0 é o nome do próprio script e $# é a quantidade total de argumentos recebidos.
+Eles são acessados por posição usando variáveis especiais: `$1` é o primeiro argumento, `$2` o segundo, e assim por diante, enquanto `$0` é o nome do próprio script e `$#` é a quantidade total de argumentos recebidos.
 
 ---
 
