@@ -1,12 +1,26 @@
-# shell-script
+# Shell Script
 
 ---
 
-Repositório com um Guia de Estudo para Shell Script
+### Sumário:
 
-
-Ordem de leitura:
+- [Definição](#definição-de-shell-script)
+- [Criando primeiro Shell Script](shell-script/criando_primeiro_shell_script/criando_primeiro_shell_script.md)
 - [Variáveis](shell-script/variaveis/variaveis.md)
-- [Argumentos / Parâmetros](shell-script/argumentos/argumentos.md)
+- [Argumentos](shell-script/argumentos/argumentos.md)
+
+---
+
+### Descrição
+
+Repositório com um guia de estudo para Shell Script.
+
+---
+
+### Definição de Shell Script
+
+Um _shell script_ é um arquivo de texto com uma sequência de comandos do sistema que o shell (como o bash) lê e executa em ordem, automatizando tarefas repetitivas em vez de você digitá-las uma por uma no terminal.
+
+Permite automatizar comandos de terminal em sistemas baseados em Unix, como Linux e MacOS.
 
 ---
