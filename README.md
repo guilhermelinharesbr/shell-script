@@ -13,6 +13,8 @@
 - [Estruturas Condicionais](shell-script/estruturas_condicionais/)
     - [if, elif, else](shell-script/estruturas_condicionais/if_elif_else.md)
 - [Operadores Relacionais](shell-script/operadores_relacionais/operadores_relacionais.md)
+- [Operadores Lógicos](shell-script/operadores_logicos/operadores_logicos.md)
+- [Operadores aritméticos]()
 
 ---
 
