@@ -10,6 +10,9 @@
 - [Comentários](shell-script/comentarios/comentarios.md)
 - [Variáveis](shell-script/variaveis/variaveis.md)
 - [Argumentos](shell-script/argumentos/argumentos.md)
+- [Estruturas Condicionais](shell-script/estruturas_condicionais/)
+    - [if, elif, else](shell-script/estruturas_condicionais/if_elif_else.md)
+- [Operadores Relacionais](shell-script/operadores_relacionais/operadores_relacionais.md)
 
 ---
 
