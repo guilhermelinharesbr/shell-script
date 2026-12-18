@@ -48,6 +48,6 @@ echo "Olá Mundo!"
 
 ---
 
-[Voltar para raiz do repositório](/README.md)
+[Voltar para o sumário do repositírio no README.md](/README.md)
 
 ---

@@ -7,6 +7,7 @@
 - [Definição](#definição-de-shell-script)
 - [Criando primeiro Shell Script](shell-script/criando_primeiro_shell_script/criando_primeiro_shell_script.md)
 - [Shebang](shell-script/shebang/shebang.md)
+- [Comentários](shell-script/comentarios/comentarios.md)
 - [Variáveis](shell-script/variaveis/variaveis.md)
 - [Argumentos](shell-script/argumentos/argumentos.md)
 
