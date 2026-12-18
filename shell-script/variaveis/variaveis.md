@@ -25,7 +25,6 @@ Pode-se escrever as variáveis toda com todas as letras maiúsculas ou com todas
 
 ### Exemplos
 
-
 Ex. Shell Script com uma declaração da variável **mensagem** e depois chamando ela usando o **$mensagem**:
 ```bash
 #!/bin/sh
@@ -50,5 +49,9 @@ Ex2. Tipos de variáveis que são aceitas:
 - `MENSAGEM`
 - `mensagem_importante`
 - `MENSAGEM_IMPORTANTE`
+
+---
+
+[Voltar para o sumário do repositírio no README.md](/README.md)
 
 ---

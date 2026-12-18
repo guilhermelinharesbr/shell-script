@@ -55,5 +55,8 @@ Parâmetros digitados: 2
 Script executado: ./exemplo_argumentos.sh
 ```
 
+---
+
+[Voltar para o sumário do repositírio no README.md](/README.md)
 
 ---
