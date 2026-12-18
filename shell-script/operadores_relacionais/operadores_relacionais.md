@@ -25,9 +25,6 @@ Sendo eles:
 | `-ge` | Maior ou igual que / _Greater than or equal_ |
 | `-le` | Menor ou igual que / _Less than or equal_ |
 
-
-
-
 ---
 
 ### Exemplos
