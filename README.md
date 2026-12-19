@@ -18,7 +18,7 @@
 - [Estruturas de Repetição](shell-script/estruturas_de_repeticao/estruturas_de_repeticao.md)
     - [for](shell-script/estruturas_de_repeticao/for.md)
     - [while](shell-script/estruturas_de_repeticao/while.md)
-    - [until]()
+    - [until](shell-script/estruturas_de_repeticao/until.md)
 
 ---
 
