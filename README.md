@@ -15,9 +15,10 @@
 - [Operadores Relacionais](shell-script/operadores_relacionais/operadores_relacionais.md)
 - [Operadores Lógicos](shell-script/operadores_logicos/operadores_logicos.md)
 - [Operadores Aritméticos](shell-script/operadores_aritmeticos/operadores_aritmeticos.md)
-- [Estruturas de Repetição]()
+- [Estruturas de Repetição](shell-script/estruturas_de_repeticao/estruturas_de_repeticao.md)
     - [for](shell-script/estruturas_de_repeticao/for.md)
     - [while](shell-script/estruturas_de_repeticao/while.md)
+    - [until]()
 
 ---
 
