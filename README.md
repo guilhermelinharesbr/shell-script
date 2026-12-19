@@ -17,7 +17,7 @@
 - [Operadores Aritméticos](shell-script/operadores_aritmeticos/operadores_aritmeticos.md)
 - [Estruturas de Repetição]()
     - [for](shell-script/estruturas_de_repeticao/for.md)
-    - [while]()
+    - [while](shell-script/estruturas_de_repeticao/while.md)
 
 ---
 
