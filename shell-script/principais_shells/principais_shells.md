@@ -7,7 +7,7 @@
 - [Descirção](#descrição)
 - [sh](#sh)
 - [bash](#bash)
-- [zsh]()
+- [zsh](#zsh)
 - [ash / dash]()
 - [fish]()
 
@@ -59,14 +59,22 @@ lrwxrwxrwx 1 root root 4 mar 31  2024 /bin/sh -> dash
 - **Ponto forte**: combina compatibilidade ampla com recursos práticos, como `[[ ... ]]`, arrays, histórico avançado, tab completion e loop aritmético `(( ... ))`.
 - **Limitação**: alguns recursos específicos do _bash_ não funcionam se o script for executado com `#!/bin/sh` em um shell estritamente POSIX.
 - **Quando usar**: administração Linux no dia a dia, scripts mais ricos em lógica e uso interativo no terminal.
-3. zsh (Z shell)
 
-Muito popular para uso interativo — inclusive como shell padrão em versões recentes do macOS — e bastante usado por quem gosta de customização avançada no terminal.
+---
 
-Ponto forte: autocompletar poderoso, correção de digitação, globbing avançado e ecossistema rico de temas e plugins (como Oh My Zsh).
-Limitação: diferenças sutis de comportamento e sintaxe em relação ao bash podem exigir ajustes ao portar scripts.
-Quando faz sentido: trabalho diário no terminal, produtividade interativa e ambientes de desenvolvimento personalizados.
-4. ash / dash (Almquist shell / Debian Almquist shell)
+### zsh
+
+**`zsh`** (Z shell)
+
+Muito popular para uso interativo, inclusive como shell padrão em versões recentes do macOS, e bastante usado por quem gosta de customização avançada no terminal.
+
+- **Ponto forte**: autocompletar poderoso, correção de digitação, globbing avançado e ecossistema rico de temas e plugins (como Oh My Zsh).
+- **Limitação**: diferenças sutis de comportamento e sintaxe em relação ao _bash_ podem exigir ajustes ao portar scripts.
+- **Quando usar**: trabalho diário no terminal, produtividade interativa e ambientes de desenvolvimento personalizados.
+
+---
+
+ash / dash (Almquist shell / Debian Almquist shell)
 
 São shells leves e rápidos, derivados do código do antigo Almquist shell. O dash é usado como /bin/sh em sistemas como Debian/Ubuntu para acelerar scripts de inicialização, e variantes do ash (via BusyBox) são comuns no Alpine Linux e sistemas embarcados.
 
