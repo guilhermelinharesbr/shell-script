@@ -8,7 +8,7 @@
 - [sh](#sh)
 - [bash](#bash)
 - [zsh](#zsh)
-- [ash / dash]()
+- [ash / dash](#ash--dash)
 - [fish]()
 
 ---
@@ -32,17 +32,6 @@ Principais exemplos de shell:
 O **`sh`** (Bourne shell / POSIX sh)
 
 É o shell clássico e o padrão mínimo especificado pela norma POSIX. Em muitas distribuições, `/bin/sh` é um link para outro shell (como dash em sistemas baseados em Debian/Ubuntu ou ash/BusyBox no Alpine Linux).
-
-Ex. Comando rodado no Linux Mint 22.3: 
-```bash
-ls -lh /bin/sh
-```
-
-Resultado:
-```bash
-# Veja que o /bin/sh é um link para o dash
-lrwxrwxrwx 1 root root 4 mar 31  2024 /bin/sh -> dash
-```
 
 - **Ponto forte**: máxima portabilidade entre sistemas Unix/Linux e ambientes enxutos (como containers e Alpine).
 - **Limitação**: tem menos recursos embutidos em comparação ao _bash_ ou _zsh_ (por exemplo, não tem arrays avançados nem expansão de chaves {1..10} no padrão puro).
@@ -74,13 +63,28 @@ Muito popular para uso interativo, inclusive como shell padrão em versões rece
 
 ---
 
-ash / dash (Almquist shell / Debian Almquist shell)
+### ash / dash
 
-São shells leves e rápidos, derivados do código do antigo Almquist shell. O dash é usado como /bin/sh em sistemas como Debian/Ubuntu para acelerar scripts de inicialização, e variantes do ash (via BusyBox) são comuns no Alpine Linux e sistemas embarcados.
+**`ash / dash`** (Almquist shell / Debian Almquist shell)
 
-Ponto forte: inicialização rápida e baixo consumo de memória/disco.
-Limitação: seguem mais de perto o padrão POSIX simples e não trazem todos os "atalhos" extras do bash.
-Quando faz sentido: ambientes minimalistas, containers, sistemas embarcados e execução rápida de scripts compatíveis com POSIX.
+São shells leves e rápidos, derivados do código do antigo Almquist shell. O **dash** é usado como `/bin/sh` em sistemas como Debian/Ubuntu para acelerar scripts de inicialização, e variantes do ash (via BusyBox) são comuns no Alpine Linux e sistemas embarcados.
+
+Ex. Comando rodado no Linux Mint 22.3, que é baseado no Ubuntu: 
+```bash
+ls -lh /bin/sh
+```
+Resultado:
+```bash
+# Veja que o /bin/sh é um link para o dash
+lrwxrwxrwx 1 root root 4 mar 31  2024 /bin/sh -> dash
+```
+
+- **Ponto forte**: inicialização rápida e baixo consumo de memória/disco.
+- **Limitação**: seguem mais de perto o padrão POSIX simples e não trazem todos os "atalhos" extras do _bash_.
+- **Quando usar**: ambientes minimalistas, containers, sistemas embarcados e execução rápida de scripts compatíveis com POSIX.
+
+---
+
 5. fish (Friendly Interactive SHell)
 
 Um shell moderno focado em experiência interativa amigável logo de cara, sem depender de longos arquivos de configuração para ter recursos visuais e de autocomplete.
