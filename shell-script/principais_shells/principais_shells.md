@@ -9,7 +9,8 @@
 - [bash](#bash)
 - [zsh](#zsh)
 - [ash / dash](#ash--dash)
-- [fish]()
+- [fish](#fish)
+- [Tabela de comparação dos Shells](#tabela-de-comparação-dos-shells)
 
 ---
 
@@ -24,6 +25,17 @@ Principais exemplos de shell:
 - zsh
 - ash / dash
 - fish
+
+Para saber qual shell você está usando no momento em uma sessão, basta rodar `echo $SHELL` ou `echo "$SHELL"`.
+
+Ex. Comando rodado no Linux Mint 22.3, que é baseado no Ubuntu: 
+```bash
+echo $SHELL
+```
+Resultado:
+```bash
+/bin/bash
+```
 
 ---
 
@@ -85,22 +97,28 @@ lrwxrwxrwx 1 root root 4 mar 31  2024 /bin/sh -> dash
 
 ---
 
-5. fish (Friendly Interactive SHell)
+### fish
+
+**`fish`**  (Friendly Interactive SHell)
 
 Um shell moderno focado em experiência interativa amigável logo de cara, sem depender de longos arquivos de configuração para ter recursos visuais e de autocomplete.
 
-Ponto forte: sugestões baseadas no histórico, realce de sintaxe em tempo real e sintaxe mais simples para o uso diário.
-Limitação: não é compatível com POSIX/bash — scripts escritos para sh/bash não rodam diretamente nele sem adaptação.
-Quando faz sentido: uso interativo no terminal quando você prioriza ergonomia e legibilidade no dia a dia.
-Comparação rápida
-Shell	Estilo / Foco	Compatível com POSIX (sh)?	Uso mais comum
-sh	Padrão clássico e portável	Sim (é a base)	Scripts portáveis e ambientes mínimos
-bash	Padrão Linux versátil e completo	Sim (com extensões próprias)	Servidores Linux, automação e terminal
-zsh	Interativo, extensível e moderno	Quase tudo (com diferenças pontuais)	Terminal interativo, macOS e dev
-ash / dash	Leve, enxuto e rápido	Sim	Containers, Alpine/embedded e /bin/sh
-fish	Ergonomia interativa imediata	Não	Uso interativo no terminal
+- **Ponto forte**: sugestões baseadas no histórico, realce de sintaxe em tempo real e sintaxe mais simples para o uso diário.
+- **Limitação**: não é compatível com POSIX/bash, scripts escritos para sh/bash não rodam diretamente nele sem adaptação.
+- **Quando usar**: uso interativo no terminal quando deseja-se priorizar ergonomia e legibilidade no dia a dia.
 
 
+---
+
+### Tabela de comparação dos Shells
+
+| Shell | Estilo / Foco | Compatível com POSIX (`sh`)? | Uso mais comum |
+| :--- | :--- | :--- | :--- |
+| `sh` | Padrão clássico e portável | Sim (é a base) | Scripts portáveis e ambientes mínimos |
+| `bash` | Padrão Linux versátil e completo | Sim (com extensões próprias) | Servidores Linux, automação e terminal |
+| `zsh` | Interativo, extensível e moderno | Quase tudo (com diferenças pontuais) | Terminal interativo, macOS e dev |
+| `ash` / `dash` | Leve, enxuto e rápido | Sim | Containers, Alpine/embedded e `/bin/sh` |
+| `fish` | Ergonomia interativa imediata | Não | Uso interativo no terminal |
 
 ---
 
