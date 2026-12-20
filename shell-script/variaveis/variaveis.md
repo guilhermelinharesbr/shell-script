@@ -19,7 +19,13 @@ Para **chamar** as variáveis, é preciso colocar um cifrão `$` antes de seu no
 
 Preferencialmente usa-se as as variáveis nos scripts entre aspas duplas, como `"$NOME"`.
 
-Pode-se escrever as variáveis toda com todas as letras maiúsculas ou com todas as letras minúsculas.
+**Não pode ter espaço em branco na atribuição**, não pode haver espaço antes nem depois do `=` (`NOME="valor"` funciona; `NOME = "valor"` tenta rodar o comando `NOME` com os argumentos `=` e `"valor"`). Já o valor da variável pode ter espaços se estiver entre aspas (`NOME="meu valor"`).
+
+**Não pode usar traço** `-`, nomes válidos de variáveis em shell (sh/bash) usam apenas letras `A-Z, a-z`, dígitos `0-9` e sublinhado `_`, e não podem começar com número. Um hífen `-` no nome não é permitido em atribuições padrão (e costuma gerar erro de identificador inválido).
+
+É **case sensitive** (diferencia maiúsculas e minúsculas): `HOST, host e Host` são três variáveis completamente distintas.
+
+**Evitar usar palavras reservadas** (e variáveis especiais/de ambiente importantes): palavras como `if, then, else, elif, fi, for, while, until, do, done, case, esac, in, function` são palavras reservadas da sintaxe do shell e causam erro ou conflito. Também vale evitar sobrescrever variáveis importantes do ambiente como `PATH, HOME, USER, IFS ou SHELL`, a menos que seja intencional.
 
 ---
 
