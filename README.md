@@ -6,6 +6,8 @@
 
 - [Definição](#definição-de-shell-script)
 - [Criando primeiro Shell Script](shell-script/criando_primeiro_shell_script/criando_primeiro_shell_script.md)
+- [Principais shells](shell-script/principais_shells/principais_shells.md)
+    - [sh, bash, zsh, ash/dash, fish](shell-script/principais_shells/principais_shells.md)
 - [Shebang](shell-script/shebang/shebang.md)
 - [Comentários](shell-script/comentarios/comentarios.md)
 - [Variáveis](shell-script/variaveis/variaveis.md)
