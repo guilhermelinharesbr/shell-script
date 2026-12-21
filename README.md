@@ -24,6 +24,8 @@
     - [for](shell-script/estruturas_de_repeticao/for.md)
     - [while](shell-script/estruturas_de_repeticao/while.md)
     - [until](shell-script/estruturas_de_repeticao/until.md)
+- [Ferramenta de análise para shell script]()
+    - [ShellCheck]()
 
 ---
 
