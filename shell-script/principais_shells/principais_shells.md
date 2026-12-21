@@ -61,6 +61,9 @@ O **`sh`** (Bourne shell / POSIX sh)
 - **Limitação**: alguns recursos específicos do _bash_ não funcionam se o script for executado com `#!/bin/sh` em um shell estritamente POSIX.
 - **Quando usar**: administração Linux no dia a dia, scripts mais ricos em lógica e uso interativo no terminal.
 
+Endereços na web:
+- [site oficial](https://www.gnu.org/software/bash/)
+
 ---
 
 ### zsh
@@ -107,6 +110,9 @@ Um shell moderno focado em experiência interativa amigável logo de cara, sem d
 - **Limitação**: não é compatível com POSIX/bash, scripts escritos para sh/bash não rodam diretamente nele sem adaptação.
 - **Quando usar**: uso interativo no terminal quando deseja-se priorizar ergonomia e legibilidade no dia a dia.
 
+Endereços na web:
+- [site oficial](https://fishshell.com/)
+- [repositório no GitHub](https://github.com/fish-shell/fish-shell/)
 
 ---
 
