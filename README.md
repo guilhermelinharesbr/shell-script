@@ -12,6 +12,7 @@
 - [Comentários](shell-script/comentarios/comentarios.md)
 - [Variáveis](shell-script/variaveis/variaveis.md)
 - [Argumentos](shell-script/argumentos/argumentos.md)
+- [Aspas Simples e Duplas](shell-script/aspas_simples_e_duplas/aspas_simples_e_duplas.md)
 - [Estruturas Condicionais](shell-script/estruturas_condicionais/)
     - [if, elif, else](shell-script/estruturas_condicionais/if_elif_else.md)
 - [Operadores Relacionais](shell-script/operadores_relacionais/operadores_relacionais.md)
