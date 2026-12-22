@@ -39,6 +39,17 @@ Como funciona cada parte dessa estrutura:
 
 Obs: o `do` pode ficar na linha de baixo sem `;`, ou na mesma linha após `;`.
 
+--
+
+Cuidados essenciais na sintaxe:
+
+- **Garantir evolução da condição**: se a variável de controle não mudar ou se o comando testado nunca alterar seu código de saída, o while vira um _loop infinito_.
+- **Aritmética moderna**: prefira `$((contador + 1))` em vez de comandos externos antigos como `expr` para somar ou subtrair contadores.
+- **Operadores numéricos vs. de texto**: use `-eq`, `-ne`, `-gt`, `-lt`, `-ge`, `-le` para números inteiros dentro de `[ ... ]`, e `=` / `!=` para cadeias de texto.
+- **Espaços dentro de** `[ ... ]`: deixe espaço após `[` e antes de `]`, por exemplo, `[ "$uso" -ge 75 ]`. Colar"deixar junto" os colchetes na expressão gera erro de sintaxe.
+- **Aspas nas variáveis**: sempre escrever `"$variavel"` dentro de `[ ... ]` para evitar falhas quando a variável estiver vazia ou tiver espaços.
+- **Posição de `continue` e `break`**: qualquer comando colocado depois de `continue` na mesma iteração não será executado, isso é crítico em `while` e `until` se a atualização do contador vier depois do `continue`, causando _loop infinito_.
+
 ---
 
 ### Exemplos
