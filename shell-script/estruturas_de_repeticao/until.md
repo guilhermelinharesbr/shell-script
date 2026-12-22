@@ -42,6 +42,16 @@ Como funciona cada parte dessa estrutura:
 
 Obs: o `do` pode ficar na linha de baixo sem `;`, ou na mesma linha após `;`.
 
+--
+
+Cuidados essenciais na sintaxe:
+
+- **Lógica invertida em relação ao `while`**: o until continua enquanto a condição for falsa (status diferente de `0`) e para assim que virar verdadeira (status `0`). É muito comum errar o sentido do sinal (`-gt` vs. `-le`) ou confundir a condição de parada.
+- **Evitar negação dupla confusa**: se você já está usando until, geralmente não precisa de `!` negando a condição, escrever `until ping ...` já significa "até o ping dar certo".
+- **Espaços dentro de** `[ ... ]`: deixe espaço após `[` e antes de `]`, por exemplo, `[ "$uso" -ge 75 ]`. Colar"deixar junto" os colchetes na expressão gera erro de sintaxe.
+- **Aspas nas variáveis**: sempre escrever `"$variavel"` dentro de `[ ... ]` para evitar falhas quando a variável estiver vazia ou tiver espaços.
+- **Posição de `continue` e `break`**: qualquer comando colocado depois de `continue` na mesma iteração não será executado, isso é crítico em `while` e `until` se a atualização do contador vier depois do `continue`, causando _loop infinito_.
+
 ---
 
 ### Exemplos
