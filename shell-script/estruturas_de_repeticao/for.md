@@ -55,6 +55,10 @@ Cuidados essenciais na sintaxe:
 - **Espaços dentro de** `[ ... ]`: deixe espaço após `[` e antes de `]`, por exemplo, `[ "$uso" -ge 75 ]`. Colar"deixar junto" os colchetes na expressão gera erro de sintaxe.
 - **Aspas nas variáveis**: sempre escrever `"$variavel"` dentro de `[ ... ]` para evitar falhas quando a variável estiver vazia ou tiver espaços.
 - **Fechamento obrigatório** com `done`: todo laço aberto com `do` exige seu respectivo done no final do bloco.
+- **Sem `$` no nome da variável após `for`**: escreve-se `for item in a b c`, e não `for $item in a b c`. O `$` só entra depois, ao ler o valor (`"$item"`).
+- **Portabilidade (`sh` vs. `bash`)**: expansões como `{1..10}` ou laços numéricos `(( i = 0; i < 5; i++ ))` são recursos do `bash` (e de alguns shells estendidos), não do `/bin/sh` POSIX puro (como o `ash` do Alpine). Se usar `#!/bin/sh`, prefira listas explícitas, comandos como `seq` ou contadores com `while/until`.
+- **Expansão de palavras (word splitting) em variáveis sem aspas**: se fizer `for arq in $lista_arquivos`, nomes com espaços serão quebrados em pedaços. Para ler linhas com segurança, o `while IFS= read -r` costuma ser mais previsível.
+- **Globbing (`*.conf`) quando não há correspondência**: se nenhum arquivo bater com o padrão, o comportamento pode variar conforme o shell; sempre vale validar com `[ -e "$arq" ]` ou `[ -f "$arq" ]` se for operar sobre o arquivo.
 
 ---
 
