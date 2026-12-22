@@ -39,7 +39,7 @@ Como funciona cada parte dessa estrutura:
 - `$variavel`: acessa o valor da iteração atual (use aspas como `"$variavel"` ao passar para comandos ou testes).
 - `done`: encerra o bloco de repetição do for.
 
-Obs: o `do` pode ficar na linha de baixo sem `;`, ou na mesma linha após `;`.
+Obs: o `do` pode ficar na linha de baixo sem `;`, ou na mesma linha após `;`, mas preferencialmente usa-se na mesma linha.
 
 --
 
@@ -47,6 +47,14 @@ Controle dentro do laço: `break` e `continue`:
 
 `break`: interrompe o for imediatamente e continua o script após o done.
 `continue`: pula o restante dos comandos da volta atual e vai direto para o próximo item da lista.
+
+--
+
+Cuidados essenciais na sintaxe:
+
+- **Espaços dentro de** `[ ... ]`: deixe espaço após `[` e antes de `]`, por exemplo, `[ "$uso" -ge 75 ]`. Colar"deixar junto" os colchetes na expressão gera erro de sintaxe.
+- **Aspas nas variáveis**: sempre escrever `"$variavel"` dentro de `[ ... ]` para evitar falhas quando a variável estiver vazia ou tiver espaços.
+- **Fechamento obrigatório** com `done`: todo laço aberto com `do` exige seu respectivo done no final do bloco.
 
 ---
 
