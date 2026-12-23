@@ -35,7 +35,9 @@ fi
 ```
 
 Resultado:
-`Olá, Ana!` 
+```bash
+Olá, Ana!
+``` 
 
 --
 
@@ -53,7 +55,9 @@ fi
 ```
 
 Resultado:
-`Olá, Ana!` 
+```bash
+Olá, Ana!
+``` 
 
 ---
 

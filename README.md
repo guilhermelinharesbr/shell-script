@@ -17,6 +17,7 @@
 - [Aspas Simples e Duplas](shell-script/aspas_simples_e_duplas/aspas_simples_e_duplas.md)
 - [Estruturas Condicionais](shell-script/estruturas_condicionais/)
     - [if, elif, else](shell-script/estruturas_condicionais/if_elif_else.md)
+    - [case](shell-script/estruturas_condicionais/case.md)
 - [Operadores Relacionais](shell-script/operadores_relacionais/operadores_relacionais.md)
     - [-eq, -ne, -gt, -lt, -ge, -le](shell-script/operadores_relacionais/operadores_relacionais.md)
 - [Operadores Lógicos](shell-script/operadores_logicos/operadores_logicos.md)
