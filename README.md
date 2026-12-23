@@ -10,6 +10,7 @@
     - [sh, bash, zsh, ash/dash, fish](shell-script/principais_shells/principais_shells.md)
 - [Shebang](shell-script/shebang/shebang.md)
 - [Comentários](shell-script/comentarios/comentarios.md)
+- [Indentação](shell-script/indentacao/indentacao.md)
 - [Tipos de dados](shell-script/tipos_de_dados/tipos_de_dados.md)
 - [Variáveis](shell-script/variaveis/variaveis.md)
 - [Argumentos](shell-script/argumentos/argumentos.md)
