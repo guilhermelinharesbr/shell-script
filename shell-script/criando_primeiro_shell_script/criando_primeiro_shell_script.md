@@ -17,6 +17,8 @@ Os scripts devem ser salvos com a extensão `.sh`.
 
 Para que um script seja executado ele precisa ter a permissão de execução ativada.
 
+É uma boa prática **deixar uma linha em branco** no **final do script**, pois evita colar ou concatenar arquivos, evita que a última instrução do script seja ignorada por alguma ferramenta, etc. Evitar deixar várias linhas em branco no final, e sim apenas uma.
+
 ---
 
 ### Prática

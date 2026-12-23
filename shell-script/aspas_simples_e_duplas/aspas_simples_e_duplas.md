@@ -103,3 +103,7 @@ Caminho literal salvo na variável: C:\Users\Guilherme\notas.txt
 | **Interpreta `\` como escape?** | Não (tudo literal) | Sim (em casos específicos como `\"`, `\\`, `\$`) |
 
 ---
+
+[Voltar para o sumário do repositírio no README.md](/README.md)
+
+---
