@@ -27,7 +27,8 @@ Peça para o usuário digitar a cidade onde mora `read -r` e imprima: `Você mor
 
 ### Gabarito
 
-1. [01.sh](01.sh)
+1. [01.sh](lista_de_exercicios/01.sh)
+2. [02.sh](lista_de_exercicios/02.sh)
 
 ---
 
