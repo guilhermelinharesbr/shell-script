@@ -26,6 +26,11 @@ Peça para o usuário digitar a cidade onde mora `read -r` e imprima: `Você mor
 Crie duas variáveis (`a=7` e `b=5`), calcule a soma usando `$((...))` e exiba o resultado no formato: `A soma de 7 + 5 é 12`.
 4. **Maior ou menor de idade** (`if/else`)
 Peça a idade do usuário. Se for maior ou igual a `18` `-ge`, exiba `Maior de idade`. Caso contrário, exiba `Menor de idade`.
+5. **Classificação de nota** (`if`/`elif`/`else`)
+Peça uma nota inteira de `0` a `10`.
+Se for `7` ou mais: `Aprovado`
+Se for `5` ou `6`: `Recuperação`
+Caso contrário: `Reprovado`
 
 ---
 
@@ -35,6 +40,7 @@ Peça a idade do usuário. Se for maior ou igual a `18` `-ge`, exiba `Maior de i
 2. [02.sh](lista_de_exercicios/02.sh)
 3. [03.sh](lista_de_exercicios/03.sh)
 4. [04.sh](lista_de_exercicios/04.sh)
+5. [05.sh](lista_de_exercicios/05.sh)
 
 ---
 
