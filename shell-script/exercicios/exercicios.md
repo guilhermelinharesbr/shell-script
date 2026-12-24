@@ -24,7 +24,8 @@ Crie um script que guarde o seu nome em uma variável e exiba na tela a mensagem
 Peça para o usuário digitar a cidade onde mora `read -r` e imprima: `Você mora em: <cidade>`.
 3. **Soma de dois números inteiros**
 Crie duas variáveis (`a=7` e `b=5`), calcule a soma usando `$((...))` e exiba o resultado no formato: `A soma de 7 + 5 é 12`.
-4. 
+4. **Maior ou menor de idade** (`if/else`)
+Peça a idade do usuário. Se for maior ou igual a `18` `-ge`, exiba `Maior de idade`. Caso contrário, exiba `Menor de idade`.
 
 ---
 
@@ -33,7 +34,7 @@ Crie duas variáveis (`a=7` e `b=5`), calcule a soma usando `$((...))` e exiba o
 1. [01.sh](lista_de_exercicios/01.sh)
 2. [02.sh](lista_de_exercicios/02.sh)
 3. [03.sh](lista_de_exercicios/03.sh)
-4. 
+4. [04.sh](lista_de_exercicios/04.sh)
 
 ---
 
