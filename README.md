@@ -30,7 +30,7 @@
     - [until](shell-script/estruturas_de_repeticao/until.md)
 - [Ferramenta de análise para shell script](shell-script/ferramentas/ShellCheck.md)
     - [ShellCheck](shell-script/ferramentas/ShellCheck.md)
-- [Exemplos](shell-script/exemplos/)
+- [Exercícios](shell-script/exercicios/exercicios.md)
 
 ---
 
