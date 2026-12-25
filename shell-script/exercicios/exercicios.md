@@ -32,6 +32,12 @@ Se for `7` ou mais: `Aprovado`
 Se for `5` ou `6`: `Recuperação`
 Caso contrário: `Reprovado`
 
+--
+
+1. **Variáveis e saída de texto** 
+1.1. Crie uma variável `sistema="Linux"` e exiba: `Sistema operacional: Linux`.
+1.2. Armazene o nome de um serviço em `servico="ssh"` e imprima: `Verificando o serviço ssh....`
+
 ---
 
 ### Gabarito
