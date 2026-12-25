@@ -39,6 +39,10 @@ Caso contrário: `Reprovado`
 1.2. Armazene o nome de um serviço em `servico="ssh"` e imprima: `Verificando o serviço ssh....`
 1.3. Crie duas variáveis `usuario="admin"` e `porta="22"` e exiba: `Conectando como admin na porta 22`.
 1.4. Guarde uma mensagem de status em `status="OK"` e imprima: `Status atual: [OK]`.
+1.5. Crie uma variável `diretorio="/var/log"` e mostre na tela: `Diretório base: /var/log`.
+
+2. **Entrada do usuário (`read -r`)**
+2.1. Peça o nome do usuário com `read -r` e exiba: `Usuário informado: <nome>`.
 
 ---
 
@@ -56,7 +60,11 @@ Caso contrário: `Reprovado`
 1.1. [1.1.sh](lista_de_exercicios/variaveis_e_saida_de_texto/1.1.sh) 
 1.2. [1.2.sh](lista_de_exercicios/variaveis_e_saida_de_texto/1.2.sh) 
 1.3. [1.3.sh](lista_de_exercicios/variaveis_e_saida_de_texto/1.3.sh) 
-1.4. [1.4.sh](lista_de_exercicios/variaveis_e_saida_de_texto/1.4.sh) 
+1.4. [1.4.sh](lista_de_exercicios/variaveis_e_saida_de_texto/1.4.sh)
+1.5. [1.5.sh](lista_de_exercicios/variaveis_e_saida_de_texto/1.5.sh)  
+
+2. **Entrada do usuário (`read -r`)**
+2.1. [2.1.sh](lista_de_exercicios/entrada_do_usuario/2.1.sh) 
 
 ---
 
