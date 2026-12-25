@@ -37,6 +37,8 @@ Caso contrário: `Reprovado`
 1. **Variáveis e saída de texto** 
 1.1. Crie uma variável `sistema="Linux"` e exiba: `Sistema operacional: Linux`.
 1.2. Armazene o nome de um serviço em `servico="ssh"` e imprima: `Verificando o serviço ssh....`
+1.3. Crie duas variáveis `usuario="admin"` e `porta="22"` e exiba: `Conectando como admin na porta 22`.
+1.4. Guarde uma mensagem de status em `status="OK"` e imprima: `Status atual: [OK]`.
 
 ---
 
@@ -47,6 +49,14 @@ Caso contrário: `Reprovado`
 3. [03.sh](lista_de_exercicios/03.sh)
 4. [04.sh](lista_de_exercicios/04.sh)
 5. [05.sh](lista_de_exercicios/05.sh)
+
+--
+
+1. **Variáveis e saída de texto**
+1.1. [1.1.sh](lista_de_exercicios/variaveis_e_saida_de_texto/1.1.sh) 
+1.2. [1.2.sh](lista_de_exercicios/variaveis_e_saida_de_texto/1.2.sh) 
+1.3. [1.3.sh](lista_de_exercicios/variaveis_e_saida_de_texto/1.3.sh) 
+1.4. [1.4.sh](lista_de_exercicios/variaveis_e_saida_de_texto/1.4.sh) 
 
 ---
 
