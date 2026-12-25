@@ -43,6 +43,8 @@ Caso contrário: `Reprovado`
 
 2. **Entrada do usuário (`read -r`)**
 2.1. Peça o nome do usuário com `read -r` e exiba: `Usuário informado: <nome>`.
+2.2. Solicite o nome de um host e imprima: `Alvo configurado: <host>`.
+2.3. Peça a porta de rede desejada e exiba: `Porta escolhida: <porta>`.
 
 ---
 
@@ -64,7 +66,9 @@ Caso contrário: `Reprovado`
 1.5. [1.5.sh](lista_de_exercicios/variaveis_e_saida_de_texto/1.5.sh)  
 
 2. **Entrada do usuário (`read -r`)**
-2.1. [2.1.sh](lista_de_exercicios/entrada_do_usuario/2.1.sh) 
+2.1. [2.1.sh](lista_de_exercicios/entrada_do_usuario/2.1.sh)
+2.2. [2.2.sh](lista_de_exercicios/entrada_do_usuario/2.2.sh)
+2.3. [2.3.sh](lista_de_exercicios/entrada_do_usuario/2.3.sh)   
 
 ---
 
