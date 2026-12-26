@@ -51,7 +51,8 @@ Caso contrário: `Reprovado`
 3. **Aritmética com inteiros (`$((...))`)**  
 3.1. Defina `x=12` e `y=8`, calcule a soma com `$((...))` e exiba: `12 + 8 = 20`.  
 3.2. Defina `total=100` e `usado=35`, calcule quanto sobrou com `$((...))` e exiba: `Livre: 65`.  
-3.3. Crie `preco=15` e `qtd=4`, calcule o valor total com `$((...))` e imprima: `Total: 60`.
+3.3. Crie `preco=15` e `qtd=4`, calcule o valor total com `$((...))` e imprima: `Total: 60`.  
+3.4. Crie `base=20` e `desconto=5`, calcule o valor final com `$((...))` e mostre: `Valor final: 15`.
 
 ---
 
@@ -82,7 +83,8 @@ Caso contrário: `Reprovado`
 3. **Aritmética com inteiros (`$((...))`)**  
 3.1. [3.1.sh](lista_de_exercicios/aritmetica_com_inteiros/3.1.sh)  
 3.2. [3.2.sh](lista_de_exercicios/aritmetica_com_inteiros/3.2.sh)  
-3.3. [3.3.sh](lista_de_exercicios/aritmetica_com_inteiros/3.3.sh)
+3.3. [3.3.sh](lista_de_exercicios/aritmetica_com_inteiros/3.3.sh)  
+3.4. [3.4.sh](lista_de_exercicios/aritmetica_com_inteiros/3.4.sh)
 
 ---
 
