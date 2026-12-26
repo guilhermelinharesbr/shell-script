@@ -48,6 +48,10 @@ Caso contrário: `Reprovado`
 2.4. Pergunte o nome de um pacote e mostre: `Instalando pacote: <pacote>`.
 2.5. Peça uma confirmação (`s` ou `n`) e exiba: `Você digitou: <resposta>`.
 
+3. **Aritmética com inteiros (`$((...))`)**
+3.1. Defina `x=12` e `y=8`, calcule a soma com `$((...))` e exiba: `12 + 8 = 20`.
+3.2.
+
 ---
 
 ### Gabarito
@@ -72,7 +76,10 @@ Caso contrário: `Reprovado`
 2.2. [2.2.sh](lista_de_exercicios/entrada_do_usuario/2.2.sh)
 2.3. [2.3.sh](lista_de_exercicios/entrada_do_usuario/2.3.sh)
 2.4. [2.4.sh](lista_de_exercicios/entrada_do_usuario/2.4.sh) 
-2.5. [2.5.sh](lista_de_exercicios/entrada_do_usuario/2.5.sh)    
+2.5. [2.5.sh](lista_de_exercicios/entrada_do_usuario/2.5.sh)
+
+3. **Aritmética com inteiros (`$((...))`)**
+3.1. [3.1.sh](lista_de_exercicios/aritmetica_com_inteiros/3.1.sh)
 
 ---
 
