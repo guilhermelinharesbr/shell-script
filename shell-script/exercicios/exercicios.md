@@ -50,37 +50,39 @@ Caso contrário: `Reprovado`
 
 3. **Aritmética com inteiros (`$((...))`)**  
 3.1. Defina `x=12` e `y=8`, calcule a soma com `$((...))` e exiba: `12 + 8 = 20`.  
-3.2. Defina `total=100` e `usado=35`, calcule quanto sobrou com `$((...))` e exiba: `Livre: 65`.
+3.2. Defina `total=100` e `usado=35`, calcule quanto sobrou com `$((...))` e exiba: `Livre: 65`.  
+3.3. Crie `preco=15` e `qtd=4`, calcule o valor total com `$((...))` e imprima: `Total: 60`.
 
 ---
 
 ### Gabarito
 
-1. [01.sh](lista_de_exercicios/01.sh)
-2. [02.sh](lista_de_exercicios/02.sh)
-3. [03.sh](lista_de_exercicios/03.sh)
-4. [04.sh](lista_de_exercicios/04.sh)
+1. [01.sh](lista_de_exercicios/01.sh)  
+2. [02.sh](lista_de_exercicios/02.sh)  
+3. [03.sh](lista_de_exercicios/03.sh)  
+4. [04.sh](lista_de_exercicios/04.sh)  
 5. [05.sh](lista_de_exercicios/05.sh)
 
 --
 
-1. **Variáveis e saída de texto**
-1.1. [1.1.sh](lista_de_exercicios/variaveis_e_saida_de_texto/1.1.sh) 
-1.2. [1.2.sh](lista_de_exercicios/variaveis_e_saida_de_texto/1.2.sh) 
-1.3. [1.3.sh](lista_de_exercicios/variaveis_e_saida_de_texto/1.3.sh) 
-1.4. [1.4.sh](lista_de_exercicios/variaveis_e_saida_de_texto/1.4.sh)
+1. **Variáveis e saída de texto**  
+1.1. [1.1.sh](lista_de_exercicios/variaveis_e_saida_de_texto/1.1.sh)  
+1.2. [1.2.sh](lista_de_exercicios/variaveis_e_saida_de_texto/1.2.sh)  
+1.3. [1.3.sh](lista_de_exercicios/variaveis_e_saida_de_texto/1.3.sh)  
+1.4. [1.4.sh](lista_de_exercicios/variaveis_e_saida_de_texto/1.4.sh)  
 1.5. [1.5.sh](lista_de_exercicios/variaveis_e_saida_de_texto/1.5.sh)  
 
-2. **Entrada do usuário (`read -r`)**
-2.1. [2.1.sh](lista_de_exercicios/entrada_do_usuario/2.1.sh)
-2.2. [2.2.sh](lista_de_exercicios/entrada_do_usuario/2.2.sh)
-2.3. [2.3.sh](lista_de_exercicios/entrada_do_usuario/2.3.sh)
-2.4. [2.4.sh](lista_de_exercicios/entrada_do_usuario/2.4.sh) 
+2. **Entrada do usuário (`read -r`)**  
+2.1. [2.1.sh](lista_de_exercicios/entrada_do_usuario/2.1.sh)  
+2.2. [2.2.sh](lista_de_exercicios/entrada_do_usuario/2.2.sh)  
+2.3. [2.3.sh](lista_de_exercicios/entrada_do_usuario/2.3.sh)  
+2.4. [2.4.sh](lista_de_exercicios/entrada_do_usuario/2.4.sh)  
 2.5. [2.5.sh](lista_de_exercicios/entrada_do_usuario/2.5.sh)
 
-3. **Aritmética com inteiros (`$((...))`)**
-3.1. [3.1.sh](lista_de_exercicios/aritmetica_com_inteiros/3.1.sh)
-3.2. [3.2.sh](lista_de_exercicios/aritmetica_com_inteiros/3.2.sh)
+3. **Aritmética com inteiros (`$((...))`)**  
+3.1. [3.1.sh](lista_de_exercicios/aritmetica_com_inteiros/3.1.sh)  
+3.2. [3.2.sh](lista_de_exercicios/aritmetica_com_inteiros/3.2.sh)  
+3.3. [3.3.sh](lista_de_exercicios/aritmetica_com_inteiros/3.3.sh)
 
 ---
 
