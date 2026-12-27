@@ -56,7 +56,9 @@ Caso contrário: `Reprovado`
 3.5. Defina `n=10`, some 1 usando `n=$((n + 1))` e exiba: `Novo valor: 11`.
 
 4. **Condicional `if / else`**  
-4.1. Leia um número inteiro e exiba `Maior que 10` se for maior que 10 (`-gt`), ou `10 ou menor` caso contrário. 
+4.1. Leia um número inteiro e exiba `Maior que 10` se for maior que 10 (`-gt`), ou `10 ou menor` caso contrário.  
+4.2. Leia uma senha. Se for igual a `1234`, exiba `Senha correta`; senão, exiba `Senha incorreta`.  
+4.3. Leia um número e exiba `Par` se o resto da divisão por 2 `$((num % 2))` for 0 `-eq`, ou `Ímpar` caso contrário. 
 
 ---
 
