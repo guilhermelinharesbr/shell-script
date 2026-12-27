@@ -4,15 +4,14 @@ read -r cor
 
 case "$cor" in
    vermelho|Vermelho|VERMELHO)
-   echo "A cor digitada foi: Vermelho";;
+   echo "A cor digitada foi: Vermelho" ;;
    
    verde|Verde|VERDE)
-   echo "A cor digitada foi: Verde";;
+   echo "A cor digitada foi: Verde" ;;
    
    azul|Azul|AZUL)
-   echo "A cor digitada foi: Azul";;
+   echo "A cor digitada foi: Azul" ;;
    
    *)
-   echo "Cor desconhecida"
-   ;;
+   echo "Cor desconhecida" ;;
 esac
