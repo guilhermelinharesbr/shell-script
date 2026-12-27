@@ -58,7 +58,9 @@ Caso contrário: `Reprovado`
 4. **Condicional `if / else`**  
 4.1. Leia um número inteiro e exiba `Maior que 10` se for maior que 10 (`-gt`), ou `10 ou menor` caso contrário.  
 4.2. Leia uma senha. Se for igual a `1234`, exiba `Senha correta`; senão, exiba `Senha incorreta`.  
-4.3. Leia um número e exiba `Par` se o resto da divisão por 2 `$((num % 2))` for 0 `-eq`, ou `Ímpar` caso contrário. 
+4.3. Leia um número e exiba `Par` se o resto da divisão por 2 `$((num % 2))` for 0 `-eq`, ou `Ímpar` caso contrário.  
+4.4. Leia um valor e exiba `Zero` se for igual a `0` `-eq`, ou `Diferente de zero` caso contrário.  
+4.5. Leia uma resposta (`sim` ou `nao`). Se for sim, exiba `Prosseguindo...`; senão, exiba `Cancelado`.
 
 ---
 
