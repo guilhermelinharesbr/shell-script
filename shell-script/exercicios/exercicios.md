@@ -55,6 +55,9 @@ Caso contrário: `Reprovado`
 3.4. Crie `base=20` e `desconto=5`, calcule o valor final com `$((...))` e mostre: `Valor final: 15`.  
 3.5. Defina `n=10`, some 1 usando `n=$((n + 1))` e exiba: `Novo valor: 11`.
 
+4. **Condicional `if / else`**  
+4.1. Leia um número inteiro e exiba `Maior que 10` se for maior que 10 (`-gt`), ou `10 ou menor` caso contrário. 
+
 ---
 
 ### Gabarito
