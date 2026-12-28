@@ -95,6 +95,12 @@ Caso contrário: `Reprovado`
 3.4. [3.4.sh](lista_de_exercicios/aritmetica_com_inteiros/3.4.sh)  
 3.5. [3.5.sh](lista_de_exercicios/aritmetica_com_inteiros/3.5.sh)
 
+
+4. **Condicional `if / else`**  
+4.1. [4.1.sh](lista_de_exercicios/condicional_if_else/4.1.sh)  
+4.2. [4.2.sh](lista_de_exercicios/condicional_if_else/4.2.sh)
+4.3. [4.3.sh](lista_de_exercicios/condicional_if_else/4.3.sh)
+
 ---
 
 [Voltar para o sumário do repositírio no README.md](/README.md)
