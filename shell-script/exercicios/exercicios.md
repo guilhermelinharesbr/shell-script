@@ -62,6 +62,9 @@ Caso contrário: `Reprovado`
 4.4. Leia um valor e exiba `Zero` se for igual a `0` `-eq`, ou `Diferente de zero` caso contrário.  
 4.5. Leia uma resposta (`sim` ou `nao`). Se for sim, exiba `Prosseguindo...`; senão, exiba `Cancelado`.
 
+5. **Condicional `if / elif / else`**  
+5.1. Leia uma temperatura inteira: `>= 30` -> `Quente`, `>= 18` -> `Agradável`, senão `Frio`.
+
 ---
 
 ### Gabarito
@@ -102,6 +105,10 @@ Caso contrário: `Reprovado`
 4.3. [4.3.sh](lista_de_exercicios/condicional_if_else/4.3.sh)  
 4.4. [4.4.sh](lista_de_exercicios/condicional_if_else/4.4.sh)  
 4.5. [4.5.sh](lista_de_exercicios/condicional_if_else/4.5.sh)
+
+
+5. **Condicional `if / elif / else`**  
+5.1. [5.1.sh](lista_de_exercicios/condicional_if_elif_else/5.1.sh)   
 
 ---
 
