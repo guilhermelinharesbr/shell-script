@@ -64,7 +64,8 @@ Caso contrário: `Reprovado`
 
 5. **Condicional `if / elif / else`**  
 5.1. Leia uma temperatura inteira: `>= 30` -> `Quente`, `>= 18` -> `Agradável`, senão `Frio`.  
-5.2. Leia a velocidade em km/h: `> 80` -> `Acima do limite`, `>= 60` -> `Atenção`, senão `Dentro do limite`.
+5.2. Leia a velocidade em km/h: `> 80` -> `Acima do limite`, `>= 60` -> `Atenção`, senão `Dentro do limite`.  
+5.3. Leia um saldo inteiro: `> 0` -> `Saldo positivo`, `= 0` -> `Saldo zerado`, senão `Saldo negativo`.
 
 ---
 
@@ -111,7 +112,9 @@ Caso contrário: `Reprovado`
 5. **Condicional `if / elif / else`**  
 5.1. [5.1.sh](lista_de_exercicios/condicional_if_elif_else/5.1.sh)  
 5.2. [5.2.sh](lista_de_exercicios/condicional_if_elif_else/5.2.sh)  
-5.3. [5.3.sh](lista_de_exercicios/condicional_if_elif_else/5.3.sh)       
+5.3. [5.3.sh](lista_de_exercicios/condicional_if_elif_else/5.3.sh)  
+5.4. [5.4.sh](lista_de_exercicios/condicional_if_elif_else/5.4.sh)  
+5.5. [5.5.sh](lista_de_exercicios/condicional_if_elif_else/5.5.sh)         
 
 ---
 
