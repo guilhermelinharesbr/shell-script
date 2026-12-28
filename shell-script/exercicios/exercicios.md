@@ -98,8 +98,10 @@ Caso contrário: `Reprovado`
 
 4. **Condicional `if / else`**  
 4.1. [4.1.sh](lista_de_exercicios/condicional_if_else/4.1.sh)  
-4.2. [4.2.sh](lista_de_exercicios/condicional_if_else/4.2.sh)
-4.3. [4.3.sh](lista_de_exercicios/condicional_if_else/4.3.sh)
+4.2. [4.2.sh](lista_de_exercicios/condicional_if_else/4.2.sh)  
+4.3. [4.3.sh](lista_de_exercicios/condicional_if_else/4.3.sh)  
+4.4. [4.4.sh](lista_de_exercicios/condicional_if_else/4.4.sh)  
+4.5. [4.5.sh](lista_de_exercicios/condicional_if_else/4.5.sh)
 
 ---
 
