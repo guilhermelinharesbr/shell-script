@@ -65,7 +65,9 @@ Caso contrário: `Reprovado`
 5. **Condicional `if / elif / else`**  
 5.1. Leia uma temperatura inteira: `>= 30` -> `Quente`, `>= 18` -> `Agradável`, senão `Frio`.  
 5.2. Leia a velocidade em km/h: `> 80` -> `Acima do limite`, `>= 60` -> `Atenção`, senão `Dentro do limite`.  
-5.3. Leia um saldo inteiro: `> 0` -> `Saldo positivo`, `= 0` -> `Saldo zerado`, senão `Saldo negativo`.
+5.3. Leia um saldo inteiro: `> 0` -> `Saldo positivo`, `= 0` -> `Saldo zerado`, senão `Saldo negativo`.  
+5.4. Leia a porcentagem de bateria: `>= 80` -> `Carga alta`, `>= 20` -> `Carga média`, senão `Bateria fraca`.
+
 
 ---
 
