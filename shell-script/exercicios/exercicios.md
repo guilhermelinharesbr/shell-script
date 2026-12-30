@@ -60,7 +60,8 @@ Nesta parte do repositório terão exercícios com seus respectivos gabaritos, o
 7.1. Percorra `seg` `ter` `qua` `qui` sex com `for` e imprima `Dia: <item>`.  
 7.2. Percorra `10` `20` `30` `40` com `for` e imprima cada número em uma linha.  
 7.3. Percorra `ping` `ssh` `curl` `git` com `for` e exiba `Ferramenta: <item>`.  
-7.4. Percorra `a` `b` `c` com for e exiba `Letra: <item>`.
+7.4. Percorra `a` `b` `c` com for e exiba `Letra: <item>`.  
+7.5. Percorra `dev` `homolog` `prod` com `for` e imprima `Ambiente: <item>`.
 
 ---
 
