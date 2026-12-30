@@ -57,7 +57,9 @@ Nesta parte do repositório terão exercícios com seus respectivos gabaritos, o
 6.2. Leia `1`, `2` ou `3` e exiba `Iniciar`, `Pausar` ou `Parar`; qualquer outro valor deve exibir `Comando inválido`.
 
 7. **Laço `for`**  
-7.1. Percorra `seg` `ter` `qua` `qui` sex com `for` e imprima `Dia: <item>`.
+7.1. Percorra `seg` `ter` `qua` `qui` sex com `for` e imprima `Dia: <item>`.  
+7.2. Percorra `10` `20` `30` `40` com `for` e imprima cada número em uma linha.  
+7.3. Percorra `ping` `ssh` `curl` `git` com `for` e exiba `Ferramenta: <item>`.
 
 ---
 
@@ -108,7 +110,11 @@ Nesta parte do repositório terão exercícios com seus respectivos gabaritos, o
 6.5. [6.5.sh](lista_de_exercicios/estrutura_case/6.5.sh)
 
 7. **Laço `for`**  
-7.1. [7.1.sh](lista_de_exercicios/laco_for/7.1.sh)
+7.1. [7.1.sh](lista_de_exercicios/laco_for/7.1.sh)  
+7.2. [7.2.sh](lista_de_exercicios/laco_for/7.2.sh)  
+7.3. [7.3.sh](lista_de_exercicios/laco_for/7.3.sh)  
+7.4. [7.4.sh](lista_de_exercicios/laco_for/7.4.sh)  
+7.5. [7.5.sh](lista_de_exercicios/laco_for/7.5.sh)
 
 ---
 
