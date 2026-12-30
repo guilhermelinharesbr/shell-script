@@ -63,6 +63,9 @@ Nesta parte do repositório terão exercícios com seus respectivos gabaritos, o
 7.4. Percorra `a` `b` `c` com for e exiba `Letra: <item>`.  
 7.5. Percorra `dev` `homolog` `prod` com `for` e imprima `Ambiente: <item>`.
 
+8. **Laço `while`**  
+8.1. Use `while` para imprimir os números de `1` a `3`, um por linha.
+
 ---
 
 ### Gabarito
@@ -102,14 +105,10 @@ Nesta parte do repositório terão exercícios com seus respectivos gabaritos, o
 5.2. [5.2.sh](lista_de_exercicios/condicional_if_elif_else/5.2.sh)  
 5.3. [5.3.sh](lista_de_exercicios/condicional_if_elif_else/5.3.sh)  
 5.4. [5.4.sh](lista_de_exercicios/condicional_if_elif_else/5.4.sh)  
-5.5. [5.5.sh](lista_de_exercicios/condicional_if_elif_else/5.5.sh)         
-
+        
 6. **Estrutura `case`**  
 6.1. [6.1.sh](lista_de_exercicios/estrutura_case/6.1.sh)  
 6.2. [6.2.sh](lista_de_exercicios/estrutura_case/6.2.sh)  
-6.3. [6.3.sh](lista_de_exercicios/estrutura_case/6.3.sh)  
-6.4. [6.4.sh](lista_de_exercicios/estrutura_case/6.4.sh)  
-6.5. [6.5.sh](lista_de_exercicios/estrutura_case/6.5.sh)
 
 7. **Laço `for`**  
 7.1. [7.1.sh](lista_de_exercicios/laco_for/7.1.sh)  
@@ -117,6 +116,9 @@ Nesta parte do repositório terão exercícios com seus respectivos gabaritos, o
 7.3. [7.3.sh](lista_de_exercicios/laco_for/7.3.sh)  
 7.4. [7.4.sh](lista_de_exercicios/laco_for/7.4.sh)  
 7.5. [7.5.sh](lista_de_exercicios/laco_for/7.5.sh)
+
+8. **Laço `while`**  
+8.1. [8.1.sh](lista_de_exercicios/laco_while/8.1.sh)   
 
 ---
 
