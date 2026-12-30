@@ -18,22 +18,6 @@ Nesta parte do repositório terão exercícios com seus respectivos gabaritos, o
 
 ### Lista de exercícios
 
-1. **Olá, mundo personalizado**
-Crie um script que guarde o seu nome em uma variável e exiba na tela a mensagem: `Olá, <nome>! Bem-vindo ao Shell Script`.
-2. **Entrada do usuário**
-Peça para o usuário digitar a cidade onde mora `read -r` e imprima: `Você mora em: <cidade>`.
-3. **Soma de dois números inteiros**
-Crie duas variáveis (`a=7` e `b=5`), calcule a soma usando `$((...))` e exiba o resultado no formato: `A soma de 7 + 5 é 12`.
-4. **Maior ou menor de idade** (`if/else`)
-Peça a idade do usuário. Se for maior ou igual a `18` `-ge`, exiba `Maior de idade`. Caso contrário, exiba `Menor de idade`.
-5. **Classificação de nota** (`if`/`elif`/`else`)
-Peça uma nota inteira de `0` a `10`.
-Se for `7` ou mais: `Aprovado`
-Se for `5` ou `6`: `Recuperação`
-Caso contrário: `Reprovado`
-
---
-
 1. **Variáveis e saída de texto**  
 1.1. Crie uma variável `sistema="Linux"` e exiba: `Sistema operacional: Linux`.  
 1.2. Armazene o nome de um serviço em `servico="ssh"` e imprima: `Verificando o serviço ssh....`  
@@ -68,18 +52,16 @@ Caso contrário: `Reprovado`
 5.3. Leia um saldo inteiro: `> 0` -> `Saldo positivo`, `= 0` -> `Saldo zerado`, senão `Saldo negativo`.  
 5.4. Leia a porcentagem de bateria: `>= 80` -> `Carga alta`, `>= 20` -> `Carga média`, senão `Bateria fraca`.
 
+6. **Estrutura `case`**  
+6.1. Leia uma cor `vermelho`, `verde`, `azul` e exiba uma mensagem correspondente para cada uma, com `*)` para `Cor desconhecida`.  
+6.2. Leia `1`, `2` ou `3` e exiba `Iniciar`, `Pausar` ou `Parar`; qualquer outro valor deve exibir `Comando inválido`.
+
+7. **Laço `for`**  
+7.1. Percorra `seg` `ter` `qua` `qui` sex com `for` e imprima `Dia: <item>`.
 
 ---
 
 ### Gabarito
-
-1. [01.sh](lista_de_exercicios/01.sh)  
-2. [02.sh](lista_de_exercicios/02.sh)  
-3. [03.sh](lista_de_exercicios/03.sh)  
-4. [04.sh](lista_de_exercicios/04.sh)  
-5. [05.sh](lista_de_exercicios/05.sh)
-
---
 
 1. **Variáveis e saída de texto**  
 1.1. [1.1.sh](lista_de_exercicios/variaveis_e_saida_de_texto/1.1.sh)  
@@ -117,6 +99,16 @@ Caso contrário: `Reprovado`
 5.3. [5.3.sh](lista_de_exercicios/condicional_if_elif_else/5.3.sh)  
 5.4. [5.4.sh](lista_de_exercicios/condicional_if_elif_else/5.4.sh)  
 5.5. [5.5.sh](lista_de_exercicios/condicional_if_elif_else/5.5.sh)         
+
+6. **Estrutura `case`**  
+6.1. [6.1.sh](lista_de_exercicios/estrutura_case/6.1.sh)  
+6.2. [6.2.sh](lista_de_exercicios/estrutura_case/6.2.sh)  
+6.3. [6.3.sh](lista_de_exercicios/estrutura_case/6.3.sh)  
+6.4. [6.4.sh](lista_de_exercicios/estrutura_case/6.4.sh)  
+6.5. [6.5.sh](lista_de_exercicios/estrutura_case/6.5.sh)
+
+7. **Laço `for`**  
+7.1. [7.1.sh](lista_de_exercicios/laco_for/7.1.sh)
 
 ---
 
