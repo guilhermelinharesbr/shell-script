@@ -66,7 +66,8 @@ Nesta parte do repositório terão exercícios com seus respectivos gabaritos, o
 8. **Laço `while`**  
 8.1. Use `while` para imprimir os números de `1` a `3`, um por linha.  
 8.2. Use `while` para fazer uma contagem regressiva de `5` até `1`.  
-8.3. Use `while` para imprimir a palavra `Rodando` 4 vezes.
+8.3. Use `while` para imprimir a palavra `Rodando` 4 vezes.  
+8.4. Use `while` para somar os números de `1` a `5` em uma variável `soma` e exibir o resultado ao final.
 
 ---
 
