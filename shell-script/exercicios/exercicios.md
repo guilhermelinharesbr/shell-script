@@ -67,7 +67,8 @@ Nesta parte do repositório terão exercícios com seus respectivos gabaritos, o
 8.1. Use `while` para imprimir os números de `1` a `3`, um por linha.  
 8.2. Use `while` para fazer uma contagem regressiva de `5` até `1`.  
 8.3. Use `while` para imprimir a palavra `Rodando` 4 vezes.  
-8.4. Use `while` para somar os números de `1` a `5` em uma variável `soma` e exibir o resultado ao final.
+8.4. Use `while` para somar os números de `1` a `5` em uma variável `soma` e exibir o resultado ao final.  
+8.5. Use `while` para imprimir apenas números pares de `2` até `6` (`2`, `4`, `6`).
 
 ---
 
@@ -121,7 +122,11 @@ Nesta parte do repositório terão exercícios com seus respectivos gabaritos, o
 7.5. [7.5.sh](lista_de_exercicios/laco_for/7.5.sh)
 
 8. **Laço `while`**  
-8.1. [8.1.sh](lista_de_exercicios/laco_while/8.1.sh)   
+8.1. [8.1.sh](lista_de_exercicios/laco_while/8.1.sh)  
+8.2. [8.2.sh](lista_de_exercicios/laco_while/8.2.sh)  
+8.3. [8.3.sh](lista_de_exercicios/laco_while/8.3.sh)  
+8.4. [8.4.sh](lista_de_exercicios/laco_while/8.4.sh)  
+8.5. [8.5.sh](lista_de_exercicios/laco_while/8.5.sh)   
 
 ---
 
