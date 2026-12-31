@@ -64,7 +64,8 @@ Nesta parte do repositório terão exercícios com seus respectivos gabaritos, o
 7.5. Percorra `dev` `homolog` `prod` com `for` e imprima `Ambiente: <item>`.
 
 8. **Laço `while`**  
-8.1. Use `while` para imprimir os números de `1` a `3`, um por linha.
+8.1. Use `while` para imprimir os números de `1` a `3`, um por linha.  
+8.2. Use `while` para fazer uma contagem regressiva de `5` até `1`.
 
 ---
 
